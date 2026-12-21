@@ -24,6 +24,8 @@ jobs:
     steps:
       - name: Checkout Repository
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Set up Node.js (LTS 22)
         uses: actions/setup-node@v4
@@ -61,6 +63,13 @@ jobs:
           VITE_BASE_PATH: /review1/
         run: |
           npm run build
+
+      - name: Generate /api/v1/status.json
+        uses: kreier/status-api/.github/actions/generate-status@main
+        with:
+          site_dir: './dist'
+          build_type: 'node'
+          source_path: '.'
 
       - name: Upload Pages Artifact
         uses: actions/upload-pages-artifact@v3
