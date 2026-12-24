@@ -1,5 +1,8 @@
 # review1 🔍🤖
 
+![GitHub License](https://img.shields.io/github/license/kreier/review1)
+![GitHub Release](https://img.shields.io/github/v/release/kreier/review1)
+
 > **Multi-Model AI Code Review, Static Analysis & Security Audit Framework**  
 > Clone any target repository, extract deterministic quantitative metrics, prompt multiple frontier AI models across 15 standard investigation dimensions, synthesize consensus, and publish an interactive report dashboard on **GitHub Pages**.
 
